@@ -1,0 +1,11 @@
+Flask
+Flask-SQLAlchemy
+SQLAlchemy
+numpy
+python-dotenv
+Flask-Migrate
+Flask-Login
+Flask-WTF
+email-validator
+gunicorn
+Flask-RestX
